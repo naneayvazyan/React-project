@@ -1,0 +1,19 @@
+{
+    "MyTemplates": "My Templates",
+    "CreateTemplate": "Create template",
+    "SearchTemplate": "Search template...",
+    "noDataMessage": "Add a template to view data",
+    "noDataTitle": "No templates found",
+    "signature": "signature",
+    "date": "date",
+    "checkbox": "checkbox",
+    "freeText": "freeText",
+    "UploadFile": "Upload a file to create template",
+    "AddDocument": " Add Document",
+    "Continue": "Continue",
+    "Configure": "Configure",
+    "Folder": "Folder",
+    "Send": "Send",
+    "NotAvailable":"This page is not available on small screens"
+
+}

@@ -1,0 +1,20 @@
+{
+    "BulkDocuments": "Bulk Send Documents",
+    "SelectTemplate": "Select Template",
+    "Preview": "Preview",
+    "Add": "Add",
+    "SearchTemplate": "Search Template",
+    "emptyMessage": "No template found. Please add a new one",
+    "UseOur": "Use our CSV template.",
+    "DownloadTemplate": "Download Template",
+    "SeparateMultiple": "Separate multiple emails/phones with ;.",
+    "AvoidQuotes": "Avoid quotes (') and dashes in contact fields.",
+    "DontRemove": "Don’t remove unused columns — just leave them empty.",
+    "UploadYour": "Upload your CSV file — see all records on this page.",
+    "ReviewSelect": "Review & select valid records to proceed.",
+    "Tips": "Tips",
+    "SuccessResult": "Documents sent successfully!",
+    "ErrorResult": "Failed to send to some recipients. Download CSV for details.",
+    "Download": "Download",
+    "Sending": "Sending to all recipients..."
+}

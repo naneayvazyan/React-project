@@ -1,0 +1,19 @@
+<svg width="101" height="100" viewBox="0 0 101 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M30.5 20H60.5L70.5 30V70H30.5V20Z" stroke="currentColor" stroke-width="4.4"/>
+    <path d="M60.5 20V30H70.5" stroke="currentColor" stroke-width="4.4"/>
+    <path d="M40.5 40H60.5M40.5 50H60.5M40.5 60H60.5" stroke="currentColor" stroke-width="4.4"/>
+    <defs>
+        <linearGradient id="paint0_linear_522_6073" x1="50.5" y1="20" x2="50.5" y2="70" gradientUnits="userSpaceOnUse">
+            <stop stop-color="currentColor"/>
+            <stop offset="1" stop-color="#0D5432"/>
+        </linearGradient>
+        <linearGradient id="paint1_linear_522_6073" x1="65.5" y1="20" x2="65.5" y2="30" gradientUnits="userSpaceOnUse">
+            <stop stop-color="currentColor"/>
+            <stop offset="1" stop-color="#0D5432"/>
+        </linearGradient>
+        <linearGradient id="paint2_linear_522_6073" x1="50.5" y1="40" x2="50.5" y2="60" gradientUnits="userSpaceOnUse">
+            <stop stop-color="currentColor"/>
+            <stop offset="1" stop-color="currentColor"/>
+        </linearGradient>
+    </defs>
+</svg>

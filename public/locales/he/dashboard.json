@@ -1,0 +1,16 @@
+{
+    "dashboard": "לוח בקרה",
+    "SignedToday": "נחתם היום",
+    "SignedThisWeek": "נחתם השבוע",
+    "QuickSend": "שליחה מהירה",
+    "ActiveDocuments": "מסמכים פעילים",
+    "RecentActions": "פעולות אחרונות",
+    "AddDocumentForSending": "הוסף מסמך לשליחה",
+    "SearchClient": "חפש לקוח",
+    "NoClientFound": "לא נמצא לקוח. אנא הוסף לקוח חדש",
+    "Send": "שלח",
+    "noDataTitleDocument": "לא נמצאו מסמכים",
+    "noDataMessageDocument": "הוסף משימה כדי לצפות בנתונים",
+    "noDataTitleRecent": "אין פעילות עדיין",
+    "noDataMessageRecent": "הפעולות האחרונות שלך יופיעו כאן"
+}

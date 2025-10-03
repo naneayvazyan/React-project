@@ -1,0 +1,12 @@
+{
+    "Clients": "Clients",
+    "AddMultiple": "Add Multiple Clients",
+    "AddClient": "Add Client",
+    "SearchClient": "Search client...",
+    "noDataMessage": "Add a client to view data",
+    "noDataTitle": "No clients found",
+    "CreateClient": "Create Client",
+    "Email": "Email",
+    "WhatsApp": "WhatsApp Number",
+    "Done": "Done"
+}

@@ -1,0 +1,15 @@
+{
+    "ImportCSV": "Import clients from a CSV",
+    "Preview": "Preview",
+    "Add": "Add",
+    "SearchClient": "Search client...",
+    "File Instructions": "File Upload Instructions",
+    "DownloadTemplate": "Download Template",
+    "UseOur": "Use our CSV template.",
+    "SeparateMultiple": "Separate multiple emails/phones with ;.",
+    "AvoidQuotes": "Avoid quotes (') and dashes in contact fields.",
+    "DontRemove": "Don’t remove unused columns — just leave them empty.",
+    "UploadYour": "Upload your CSV file — see all records on this page.",
+    "ReviewSelect": "Review & select valid records to proceed.",
+    "Tips": "Tips"
+}

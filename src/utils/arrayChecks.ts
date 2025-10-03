@@ -1,0 +1,1 @@
+export const isEmpty = (arr: any[]) => arr.length === 0;

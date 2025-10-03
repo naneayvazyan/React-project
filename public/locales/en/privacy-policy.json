@@ -1,0 +1,48 @@
+{
+    "title": "Privacy Policy",
+    "backToSignIn": "Back to Sign In",
+    "lastUpdated": "Effective Date: August 7, 2025",
+    "informationWeCollect": {
+        "title": "1. Information We Collect",
+        "content": "We may collect the following types of information:",
+        "item1": "Personal details (e.g., name, email address, phone number)",
+        "item2": "Documents and digital signatures",
+        "item3": "Usage data, including IP address, device info, and browser type"
+    },
+    "howWeUseYourInformation": {
+        "title": "2. How We Use Your Information",
+        "content": "We use your information to:",
+        "item1": "Provide and improve our services",
+        "item2": "Communicate with you",
+        "item3": "Ensure legal compliance",
+        "item4": "Support and troubleshoot user experience"
+    },
+    "informationSharing": {
+        "title": "3. Sharing of Information",
+        "content": "We do not sell or rent your personal information. We may share information with:",
+        "item1": "Service providers who help us operate QuickSign",
+        "item2": "Legal authorities if required by law"
+    },
+    "dataSecurity": {
+        "title": "4. WhatsApp Integration",
+        "content": "If you interact with QuickSign via WhatsApp, we may process your phone number and message data to provide signing services and support."
+    },
+    "yourRights": {
+        "title": "5. Security",
+        "content": "We implement reasonable technical and organizational safeguards to protect your data, though no system can be 100% secure."
+    },
+    "cookiesAndTracking": {
+        "title": "6. Your Rights",
+        "content": "You have the right to access, correct, or delete your personal information. To make a request, contact us at support@quicksign.co.il."
+    },
+    "childrensPrivacy": {
+        "title": "7.  Changes to This Policy",
+        "content": "We may update this policy. Any changes will be posted on this page with a new effective date."
+    },
+
+    "contactUs": {
+        "title": "8. Contact Us",
+        "content": "If you have questions about this Privacy Policy, please email support@quicksign.co.il."
+    }
+}
+

@@ -1,0 +1,16 @@
+{
+    "dashboard": "Dashboard",
+    "SignedToday": "Signed today",
+    "SignedThisWeek": "Signed this week",
+    "QuickSend": "Quick Send",
+    "ActiveDocuments": "Active Documents",
+    "RecentActions": "Recent Actions",
+    "AddDocumentForSending": "Add a Document for Sending",
+    "SearchClient": "Search Client",
+    "NoClientFound": "No client found. Please add a new one",
+    "Send": "Send",
+    "noDataTitleDocument": "No documents found",
+    "noDataMessageDocument": "Add a task to view data",
+    "noDataTitleRecent": "No activity yet",
+    "noDataMessageRecent": "Your recent actions will appear here"
+}

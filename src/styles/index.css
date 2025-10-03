@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import './calendar.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;
+}
+body{
+  overflow-x: hidden;
+}
+/* globals.css */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #707070; /* Dark Gray */
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #4B5563; /* Lighter Gray on hover */
+}
+
+@layer components {
+  .pageContainer {
+    @apply p-[30px];
+    @apply w-full;
+    @apply flex; 
+    @apply flex-col;
+    @apply gap-5;
+    @apply h-[100%];
+    @apply min-h-[calc(100vh-80px)];
+    @apply max-lg:min-h-[calc(100vh-70px)];
+    @apply max-xs:p-[10px];
+  }
+}
+.border-dashed-custom {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='20' ry='20' stroke='%23333' stroke-width='1' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='round'/%3e%3c/svg%3e");
+  border-radius: 20px;
+}
+
+.activity-panel {
+  @apply fixed top-0 right-0 w-[448px] h-full  p-6 z-40 shadow-xl transition-transform duration-300 rtl:right-auto rtl:left-0;
+  transform: translateX(100%);
+}
+
+.activity-panel.open {
+  transform: translateX(0%);
+}
+[dir="rtl"] .activity-panel {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .activity-panel.open {
+  transform: translateX(0%);
+}
+.react-resizable-handle, .react-resizable-handle-se{
+  fill: white;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-900
+  }
+}
+
+.signature-canvas {
+  background-color: #65656521;
+  border: 1px solid #17A25F61;
+  border-radius: 12px;
+}
+
+
+.diagonal-box {
+  width: 100%;
+  height: 100px;
+  position: relative;
+  background-color: #f9f9f9;
+}
+
+.diagonal-box svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
